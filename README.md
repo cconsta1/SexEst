@@ -71,10 +71,6 @@ Notes on models and data
 Contributing
 - See `CONTRIBUTING.md` for guidance on reporting issues, documentation edits, and reproducing the analysis.
 
-Recommended housekeeping
-- Add a `.gitignore` to avoid committing virtual environments, caches, or large model binaries.
-- Consider adding badges (license, demo link) and an explicit `DATA_AVAILABILITY.md` to document the provenance and citation of the datasets used.
-
 License
 - This repository is licensed under the Apache License 2.0. See `LICENSE` for details.
 
